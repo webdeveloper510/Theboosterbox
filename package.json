@@ -4,8 +4,8 @@
   "sideEffects": false,
   "version": "0.2.1",
   "scripts": {
-    "dev": "shopify hydrogen dev",
-    "build": "shopify hydrogen build",
+    "dev": "node init && shopify hydrogen dev",
+    "build": "node init && shopify hydrogen build",
     "preview": "npm run build && shopify hydrogen preview",
     "lint": "eslint --no-error-on-unmatched-pattern --ext .js,.ts,.jsx,.tsx .",
     "format": "prettier --write --ignore-unknown .",
